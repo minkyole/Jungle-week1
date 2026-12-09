@@ -34,7 +34,7 @@
 
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
-flowchart LR
+flowchart TD
     A[마우스 · 게임패드 입력] --> B[GamepadManager]
     B --> C[알 이동 · 낙하]
     C --> D[물리 시뮬레이션<br/>충돌 · 반발]

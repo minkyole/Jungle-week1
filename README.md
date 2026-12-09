@@ -33,6 +33,7 @@
 ## 🔁 동작 흐름
 
 ```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart LR
     A[마우스 · 게임패드 입력] --> B[GamepadManager]
     B --> C[알 이동 · 낙하]

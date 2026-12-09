@@ -1,3 +1,67 @@
+<div align="center">
+
+# 🐸 Week 01 · FrogEgg Merge
+
+**DirectX 11로 만든 수박게임 방식의 2D 물리 합성 게임**
+
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![DirectX 11](https://img.shields.io/badge/DirectX_11-107C10?style=for-the-badge&logo=xbox&logoColor=white)
+![HLSL](https://img.shields.io/badge/HLSL-5E5E5E?style=for-the-badge)
+![ImGui](https://img.shields.io/badge/ImGui-1E1E1E?style=for-the-badge)
+![XInput](https://img.shields.io/badge/XInput-107C10?style=for-the-badge&logo=xbox&logoColor=white)
+
+*크래프톤 정글 게임테크랩 4기 · 1주차 · 팀 프로젝트*
+
+</div>
+
+---
+
+## 📖 소개
+
+같은 단계의 알 두 개가 닿으면 다음 단계로 합성되는 2D 물리 게임입니다. 저는 **합성 · 스코어 게임 로직, 게임패드 입력, 오디오**를 맡았습니다.
+
+## 🙋 내가 맡은 부분
+
+| | 기능 | 내용 |
+|:---:|---|---|
+| 🎯 | **게임 로직** | 같은 단계 알 합성, 스코어, 최고 단계 합성 처리, 보관 슬롯(홀드) |
+| 🎮 | **게임패드 입력** | `GamepadManager` 설계, 좌우 이동 · 낙하 · 보관 |
+| 🔊 | **오디오** | 효과음 재생, 초기화 실패 처리 |
+
+> 📂 **주요 파일:** `GameSession.cpp`, `GameApplication.cpp`, `GamepadInputManager.*`, `Audio.*`
+
+## 🔁 동작 흐름
+
+```mermaid
+flowchart LR
+    A[마우스 · 게임패드 입력] --> B[GamepadManager]
+    B --> C[알 이동 · 낙하]
+    C --> D[물리 시뮬레이션<br/>충돌 · 반발]
+    D --> E{같은 단계 충돌?}
+    E -- 예 --> F[다음 단계로 합성]
+    F --> G[스코어 · 효과음]
+    E -- 아니오 --> D
+```
+
+## 🚀 빌드 및 실행
+
+`Week0.slnx`를 Visual Studio 2022로 열고 빌드합니다. (Windows · x64)
+
+## 👥 팀
+
+| 팀원 | 내 커밋 |
+|---|:---:|
+| kimpro4214, akghxhs55, minkyole | 16개 (merge 제외) |
+
+> 🏷️ 최종 제출본: [v1.0](https://github.com/minkyole/Jungle-week1/releases/tag/v1.0)
+
+## 📄 원본 팀 README
+
+> 아래는 팀이 작성한 원본 README입니다.
+
+<details>
+<summary><b>펼쳐 보기</b></summary>
+
 # FrogEgg Merge
 
 DirectX 11과 C++로 만든 수박 게임 방식의 2D 물리 합성 게임입니다. 플레이어는 떨어뜨릴 알을 좌우로 움직여 같은 레벨끼리 합성하고, 더 높은 단계의 알과 점수를 얻습니다.
@@ -77,3 +141,13 @@ data/            리더보드 저장 데이터
 ## 팀
 
 이재호, 이민규, 김현규
+
+</details>
+
+---
+
+<div align="center">
+
+[📚 전체 주차 보기 · Jungle-TechLab](https://github.com/minkyole/Jungle-TechLab)
+
+</div>

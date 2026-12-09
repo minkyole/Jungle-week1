@@ -22,11 +22,11 @@
 
 ## 🙋 내가 맡은 부분
 
-| | 기능 | 내용 |
+| | 기⁠능 | 내⁠용 |
 |:---:|---|---|
-| 🎯 | **게임 로직** | 같은 단계 알 합성, 스코어, 최고 단계 합성 처리, 보관 슬롯(홀드) |
-| 🎮 | **게임패드 입력** | `GamepadManager` 설계, 좌우 이동 · 낙하 · 보관 |
-| 🔊 | **오디오** | 효과음 재생, 초기화 실패 처리 |
+| 🎯 | **게⁠임 로⁠직** | 같⁠은 단⁠계 알 합⁠성, 스⁠코⁠어, 최⁠고 단⁠계 합⁠성 처⁠리, 보⁠관 슬⁠롯(홀⁠드) |
+| 🎮 | **게⁠임⁠패⁠드 입⁠력** | `GamepadManager` 설⁠계, 좌⁠우 이⁠동 · 낙⁠하 · 보⁠관 |
+| 🔊 | **오⁠디⁠오** | 효⁠과⁠음 재⁠생, 초⁠기⁠화 실⁠패 처⁠리 |
 
 > 📂 **주요 파일:** `GameSession.cpp`, `GameApplication.cpp`, `GamepadInputManager.*`, `Audio.*`
 
@@ -50,9 +50,9 @@ flowchart TD
 
 ## 👥 팀
 
-| 팀원 | 내 커밋 |
+| 팀⁠원 | 내 커⁠밋 |
 |---|:---:|
-| kimpro4214, akghxhs55, minkyole | 16개 (merge 제외) |
+| kimpro4214, akghxhs55, minkyole | 16개 (merge 제⁠외) |
 
 > 🏷️ 최종 제출본: [v1.0](https://github.com/minkyole/Jungle-week1/releases/tag/v1.0)
 

@@ -35,12 +35,12 @@
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart TD
-    A[마우스 · 게임패드 입력] --> B[GamepadManager]
+    A[마우스 ·<br/>게임패드 입력] --> B[GamepadManager]
     B --> C[알 이동 · 낙하]
-    C --> D[물리 시뮬레이션<br/>충돌 · 반발]
-    D --> E{같은 단계 충돌?}
-    E -- 예 --> F[다음 단계로 합성]
-    F --> G[스코어 · 효과음]
+    C --> D[물리<br/>시뮬레이션<br/>충돌 · 반발]
+    D --> E{같은 단계<br/>충돌?}
+    E -- 예 --> F[다음 단계로<br/>합성]
+    F --> G[스코어 ·<br/>효과음]
     E -- 아니오 --> D
 ```
 
